@@ -24,6 +24,9 @@ export interface Project {
   apiUrl?: string
   imageUrl?: string
   imageAlt?: string
+  previewLabel?: string
+  previewTheme?: "default" | "light"
+  imagePosition?: "center" | "top"
 }
 
 export const projects: Project[] = [
@@ -134,6 +137,7 @@ export const projects: Project[] = [
     docsUrl: "https://blossom-demo.onrender.com/index.html",
     imageUrl: "/blossom-preview.jpg",
     imageAlt: "Pantalla de inicio de sesión - Blossom Institute",
+    previewTheme: "light",
     challenge:
       "Centralizar y ordenar los procesos académicos institucionales, permitiendo a administradores, profesores y estudiantes gestionar comisiones, clases, asistencias y entregas de trabajos desde un sistema unificado, seguro y modular.",
     solution:
@@ -158,6 +162,76 @@ export const projects: Project[] = [
       "Autenticación y autorización con ASP.NET Core Identity + JWT por roles.",
       "Modelo académico completo: cursos, clases, matrículas, entregas y asistencia.",
       "Persistencia relacional con PostgreSQL y Entity Framework Core.",
+    ],
+  },
+
+  {
+    slug: "arma-tu-pogo",
+    title: "Arma tu Pogo",
+    category: "Aplicación Full Stack",
+    type: "Proyecto académico colaborativo",
+    status: "En desarrollo",
+    featured: true,
+    summary:
+      "Marketplace de contratación musical que conecta artistas y organizadores de eventos. Desarrollado con Next.js, TypeScript, Prisma y Supabase, centraliza la publicación de fechas, postulaciones, negociaciones y contrataciones.",
+    description:
+      "Arma tu Pogo es una plataforma web full stack desarrollada en equipo para la materia Metodologías de Desarrollo Web. Conecta músicos, proyectos musicales, organizadores de eventos y público de la escena independiente en un marketplace especializado que ordena la publicación de recitales, postulaciones, selección directa, negociación de cachés mediante ofertas y contraofertas, control de disponibilidad y valoraciones mutuas.",
+    role: "Participación en el desarrollo colaborativo full stack, modelado de reglas de negocio, validaciones y calidad del software junto al equipo del proyecto.",
+    primaryTags: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Supabase",
+    ],
+    tags: [
+      "Next.js App Router",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Server Components",
+      "Server Actions",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Supabase Auth",
+      "Supabase Storage",
+      "Zod",
+      "React Hook Form",
+      "Vitest",
+      "Playwright",
+      "GitHub Actions",
+    ],
+    repoUrl: "https://github.com/Terrazzino/ARMATUPOGO",
+    liveUrl: "https://armatupogo.vercel.app",
+    imageUrl: "/arma-tu-pogo-preview.jpg",
+    imageAlt: "Pantalla principal de Arma tu Pogo — Cartelera de recitales independientes",
+    previewLabel: "armatupogo.vercel.app",
+    imagePosition: "top",
+    challenge:
+      "En la escena musical independiente, la coordinación entre bandas y organizadores suele dispersarse en redes sociales y mensajes informales, sin trazabilidad sobre fechas disponibles, postulaciones, acuerdos económicos ni reputación previa.",
+    solution:
+      "Se construyó una aplicación web full stack con Next.js App Router, Prisma ORM, PostgreSQL y Supabase que unifica perfiles de proyectos musicales, publicación de eventos, postulaciones, invitaciones directas, negociación estructurada de cachés, notificaciones internas y cartelera pública.",
+    architecture:
+      "Aplicación full stack monolítica sobre Next.js App Router y React 19 que combina Server Components, Server Actions y Route Handlers REST respaldados por una capa compartida de acceso y reglas de negocio, validación con Zod, persistencia relacional en PostgreSQL vía Prisma ORM, y autenticación y almacenamiento con políticas RLS en Supabase.",
+    features: [
+      "Gestión de proyectos musicales con perfiles públicos, enlaces y baja lógica.",
+      "Publicación y búsqueda de eventos con cupos, horarios, flyers y precio de entrada informativo.",
+      "Postulaciones de proyectos activos y selección directa por parte de organizadores.",
+      "Contrataciones y negociación económica mediante ofertas y contraofertas sin pagos reales en el MVP.",
+      "Control de disponibilidad horaria, cupos y concurrencia mediante transacciones Serializable en PostgreSQL.",
+      "Valoraciones mutuas tras contratos completados, notificaciones internas persistentes y cartelera pública.",
+    ],
+    learnings: [
+      "Diseño de reglas de negocio críticas con integridad relacional, transacciones Serializable y reintentos ante conflictos de concurrencia.",
+      "Integración de pruebas unitarias y de integración con Vitest junto a pruebas End-to-End con Playwright sobre Supabase Local en GitHub Actions.",
+      "Trabajo colaborativo guiado por especificación funcional, documentación operativa viva y revisión por pares en Pull Requests.",
+    ],
+    highlights: [
+      "Marketplace full stack con Next.js App Router, React 19, TypeScript y Tailwind CSS 4.",
+      "Modelo relacional en PostgreSQL con Prisma ORM, restricciones de unicidad y transacciones Serializable.",
+      "Autenticación con Supabase Auth y almacenamiento de imágenes protegido con políticas RLS.",
+      "Validación estricta en cliente y servidor con Zod y React Hook Form.",
+      "Pipeline de CI en GitHub Actions con TypeScript, ESLint, Vitest y Playwright sobre Supabase Local.",
     ],
   },
 
