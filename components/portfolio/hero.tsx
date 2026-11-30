@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import ulisesPhoto from "@/public/uliphoto.jpg"
 import { Button } from "@/components/ui/button"
 import { ArrowDown, Github, Linkedin, FileText, MapPin } from "lucide-react"
 import { ScrollIndicator } from "@/components/portfolio/scroll-indicator"
@@ -23,7 +24,7 @@ export function Hero() {
           {/* 1. Circular Photograph (180–210px) */}
           <div className="hero-enter-photo relative h-[190px] w-[190px] sm:h-[210px] sm:w-[210px] shrink-0 overflow-hidden rounded-full border border-border/80 shadow-lg">
             <Image
-              src="/uliphoto.jpg"
+              src={ulisesPhoto}
               alt="Fotografía de Ulises Sosa"
               fill
               quality={90}
@@ -224,7 +225,7 @@ export function Hero() {
           <div className="flex justify-center md:col-span-5 md:justify-end">
             <div className="hero-enter-photo relative h-[235px] w-[235px] lg:h-[250px] lg:w-[250px] shrink-0 overflow-hidden rounded-full border border-border/80 shadow-lg">
               <Image
-                src="/uliphoto.jpg"
+                src={ulisesPhoto}
                 alt="Fotografía profesional de Ulises Sosa"
                 fill
                 quality={90}
